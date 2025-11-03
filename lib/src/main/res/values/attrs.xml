@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <declare-styleable name="DoraPatternView">
+        <attr name="dview_pv_passwordMinLength" format="integer" />
+        <attr name="dview_pv_passwordMaxLength" format="integer" />
+
+        <attr name="dview_pv_innerColor" format="color|reference" />
+        <attr name="dview_pv_outerColor" format="color|reference" />
+
+        <attr name="dview_pv_selectedInnerColor" format="color|reference" />
+        <attr name="dview_pv_selectedOuterColor" format="color|reference" />
+
+        <attr name="dview_pv_successInnerColor" format="color|reference" />
+        <attr name="dview_pv_successOuterColor" format="color|reference" />
+
+        <attr name="dview_pv_errorInnerColor" format="color|reference" />
+        <attr name="dview_pv_errorOuterColor" format="color|reference" />
+
+        <attr name="dview_pv_lineColor" format="color|reference" />
+        <attr name="dview_pv_errorLineColor" format="color|reference" />
+        <attr name="dview_pv_successLineColor" format="color|reference" />
+
+        <attr name="dview_pv_arrowColor" format="color|reference" />
+        <attr name="dview_pv_errorArrowColor" format="color|reference" />
+        <attr name="dview_pv_successArrowColor" format="color|reference" />
+
+        <attr name="dview_pv_drawArrow" format="boolean" />
+    </declare-styleable>
+
+</resources>
